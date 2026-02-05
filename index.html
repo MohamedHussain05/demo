@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>My Simple Website</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; line-height: 1.6; }
+    header { padding: 24px; background: #f4f4f4; }
+    main { padding: 24px; max-width: 900px; margin: 0 auto; }
+    nav a { margin-right: 12px; text-decoration: none; }
+    .card { padding: 16px; border: 1px solid #ddd; border-radius: 10px; margin: 16px 0; }
+    footer { padding: 16px; text-align: center; color: #666; border-top: 1px solid #eee; }
+    button { padding: 10px 14px; border: 0; border-radius: 8px; cursor: pointer; }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Welcome to My Website</h1>
+    <p>This is a simple page to test local hosting in VS Code.</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="about" class="card">
+      <h2>About</h2>
+      <p>Hello! I’m building a simple website. This page is running locally.</p>
+    </section>
+
+    <section id="services" class="card">
+      <h2>Services</h2>
+      <ul>
+        <li>Website setup</li>
+        <li>Basic design</li>
+        <li>Local testing</li>
+      </ul>
+    </section>
+
+    <section id="contact" class="card">
+      <h2>Contact</h2>
+      <p>Email: yourname@example.com</p>
+      <button id="btn">Click Me</button>
+      <p id="msg"></p>
+    </section>
+  </main>
+
+  <footer>
+    © <span id="year"></span> My Simple Website
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+
+    document.getElementById("btn").addEventListener("click", function () {
+      document.getElementById("msg").textContent = "✅ Button clicked! Your JS is working.";
+    });
+  </script>
+</body>
+</html>
+ 
